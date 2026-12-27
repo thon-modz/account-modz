@@ -1,0 +1,26 @@
+
+{
+  "account": {
+    "name": "Thoni Project",
+    "username": "@thon_project",
+    "id": "829104",
+    "avatar": "profile.png",
+    "bio": "Creative Video Editor",
+    "verified": true,
+    "status": "Premium Member"
+  },
+  "membership": {
+    "name": "Premium",
+    "status": "Active",
+    "expires": "2027-12-31"
+  },
+  "feed": [
+    {
+      "id": "post_001",
+      "title": "Welcome to Thoni Project",
+      "description": "Welcome to our creative community!",
+      "date": "2026-12-27",
+      "image": null
+    }
+  ]
+}
